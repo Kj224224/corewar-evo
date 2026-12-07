@@ -154,7 +154,7 @@ Top-5 evolved assemblies and per-benchmark W/D/L breakdowns are saved in [result
 
 ---
 
-## Findings and Limitations (Notes to Expand in Your Own Words)
+## Findings and Limitations
 
 - **Convergence vs. open-endedness:** *[Placeholder: interpret the contrast between high genotypic edit distance (0.817–0.985) and decaying behavioral novelty rate (0.013–0.105 at gen 59).]*
 - **Core size (`400` vs. `8000`):** *[Placeholder: discuss why `core=400` achieves higher benchmark fitness (up to 0.925 vs. 0.843) and more unique behaviors than `core=8000` within `max_cycles=16000`.]*
@@ -164,9 +164,17 @@ Top-5 evolved assemblies and per-benchmark W/D/L breakdowns are saved in [result
 
 ---
 
-## Related Work (To Verify and Expand)
+## Related Work
 
-- **Core War:** A. K. Dewdney, *"Computer Recreations: In the game called Core War hostile programs engage in a battle of bits"*, *Scientific American* (May 1984).
-- **Tierra:** Thomas S. Ray (1991), self-replicating assembly programs competing for CPU time and memory.
-- **Avida:** Charles Ofria, Claus O. Wilke, Richard E. Lenski, et al. — digital evolution platform for studying adaptation and complexity.
-- **Core War Evolution:** Prior genetic programming and coevolution studies in Redcode (to be cited and verified).
+*All references below are unverified until confirmed by the author.*
+
+- **[Unverified] Core War:** A. K. Dewdney, *"Computer Recreations: In the game called Core War hostile programs engage in a battle of bits"*, *Scientific American* (May 1984).
+- **[Unverified] Tierra:** Thomas S. Ray (1991), self-replicating assembly programs competing for CPU time and memory.
+- **[Unverified] Avida:** Charles Ofria, Claus O. Wilke, Richard E. Lenski, et al. — digital evolution platform for studying adaptation and complexity.
+- **[Unverified] Core War Evolution:** Prior genetic programming and coevolution studies in Redcode.
+
+---
+
+## AI Assistance
+
+Parts of this code were written with AI assistance and reviewed by the author.
