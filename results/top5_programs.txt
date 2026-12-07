@@ -1,0 +1,189 @@
+; Top Evolved Core War Programs
+; Generated from sweep results; add your behavioral annotations below.
+
+; === Rank #1 | N400_mut0.03_static (seed=1) | bench_fitness=1.048 | eval=15W/45D/0L ===
+; Benchmark breakdown: imp: 7W/3D/0L, dwarf: 1W/9D/0L, stone: 2W/8D/0L, scanner: 1W/9D/0L, imp_ring: 4W/6D/0L, imp_dwarf: 0W/10D/0L
+; Notes (to be filled in by author): <describe strategy and vulnerabilities>
+SLT -102, -61
+CMP #181, 69
+SPL #111, -95
+ADD 198, @-64
+SPL #111, -95
+DJN #-61, @-44
+DJN #-61, @-44
+ADD 198, @-41
+ADD 198, @-64
+SPL #111, -95
+DJN #163, -59
+JMZ -14, -187
+DJN #-61, @-44
+DJN #-61, @-44
+ADD 198, @-60
+SPL #163, -79
+SLT #178, #-114
+JMN #178, #-114
+SLT @21, #90
+DJN #163, -78
+SPL 111, -95
+SPL #111, -95
+ADD 198, @-78
+SPL #111, -95
+DJN #-61, @-44
+DJN #-61, @-44
+JMZ -102, #-61
+CMP #181, 69
+CMP #181, 69
+SPL #111, -95
+ADD 198, @-64
+SPL #111, -95
+DJN #-61, @-44
+JMN -126, @105
+CMP #184, 69
+
+; === Rank #2 | N400_mut0.25_static (seed=0) | bench_fitness=1.036 | eval=16W/44D/0L ===
+; Benchmark breakdown: imp: 7W/3D/0L, dwarf: 3W/7D/0L, stone: 2W/8D/0L, scanner: 2W/8D/0L, imp_ring: 2W/8D/0L, imp_dwarf: 0W/10D/0L
+; Notes (to be filled in by author): <describe strategy and vulnerabilities>
+SPL #-20, @-31
+DJN #-137, @-102
+SUB #-3, @166
+DJN #166, -104
+DJN #-166, @-83
+SPL #-140, 170
+ADD #-18, @-18
+MOV #-168, @-102
+JMZ #173, -104
+JMP #-144, #-106
+ADD @116, #167
+DJN #49, -102
+ADD -21, #-42
+SUB #-186, -9
+SPL -11, -40
+DJN @-153, 160
+DAT 154, -127
+SLT @-140, #182
+CMP 151, -126
+
+; === Rank #3 | N400_mut0.1_static (seed=1) | bench_fitness=1.011 | eval=16W/44D/0L ===
+; Benchmark breakdown: imp: 8W/2D/0L, dwarf: 0W/10D/0L, stone: 2W/8D/0L, scanner: 0W/10D/0L, imp_ring: 6W/4D/0L, imp_dwarf: 0W/10D/0L
+; Notes (to be filled in by author): <describe strategy and vulnerabilities>
+SPL #-40, @76
+SPL -40, 76
+JMN @-196, @-58
+SPL #-38, #-187
+DJN #111, @-13
+DJN #88, @-13
+DJN #161, @-72
+DAT 106, @-22
+MOV #-161, @156
+CMP @-94, @22
+SPL 189, @-114
+DJN @163, -78
+DJN #22, -174
+SPL 59, #-3
+MOV @-14, 57
+ADD -24, 60
+SPL 188, #-116
+ADD -16, #73
+DJN #141, @-78
+JMP #178, @-114
+SPL #-159, 144
+SPL #112, #10
+SPL #-40, @58
+ADD #-196, @-59
+SPL #-14, #-187
+DJN #111, @-22
+ADD #-2, @-54
+DJN -142, #8
+JMZ -131, #8
+SPL #-18, #-187
+DJN #111, @-22
+ADD #-2, @-54
+DAT -142, #8
+SPL #-16, @73
+DJN #163, @-78
+SPL @-196, @-66
+SUB #-14, #-187
+ADD 90, #-8
+MOV #59, #-14
+SLT @-3, @-195
+MOV @59, #-14
+DJN #163, @-77
+DJN #-44, #-22
+JMZ @-142, #12
+SPL @-16, @66
+SPL 59, #-3
+DAT @-14, 57
+ADD -24, #60
+SPL 188, #-116
+DJN -16, #73
+
+; === Rank #4 | N400_mut0.03_static (seed=4) | bench_fitness=0.988 | eval=17W/43D/0L ===
+; Benchmark breakdown: imp: 6W/4D/0L, dwarf: 0W/10D/0L, stone: 4W/6D/0L, scanner: 2W/8D/0L, imp_ring: 2W/8D/0L, imp_dwarf: 3W/7D/0L
+; Notes (to be filled in by author): <describe strategy and vulnerabilities>
+SPL #174, #171
+SPL #-81, @64
+SLT @173, #184
+MOV @-2, @-94
+DJN #-49, @-107
+DJN #-42, @-107
+SPL #-81, 64
+DJN @-113, -89
+JMZ #-60, #-37
+JMN #-191, #-190
+ADD @-81, @64
+JMZ -127, @116
+SLT @167, #178
+MOV 36, @-39
+SPL #-81, 64
+SPL @-113, -89
+DJN @65, #-134
+SLT @173, #178
+MOV 35, @-39
+DAT -110, #-122
+CMP #140, 56
+SLT #-81, @64
+MOV 36, @-39
+SPL #-81, @64
+DJN @-113, -89
+SPL #174, @171
+SPL #-81, @64
+SLT @173, #184
+JMZ #-60, #-37
+
+; === Rank #5 | N400_mut0.1_static (seed=2) | bench_fitness=0.984 | eval=14W/46D/0L ===
+; Benchmark breakdown: imp: 10W/0D/0L, dwarf: 0W/10D/0L, stone: 0W/10D/0L, scanner: 3W/7D/0L, imp_ring: 1W/9D/0L, imp_dwarf: 0W/10D/0L
+; Notes (to be filled in by author): <describe strategy and vulnerabilities>
+SPL #-6, -143
+SPL #-17, -143
+DJN #188, @-6
+JMN -23, @-87
+SPL @-17, -150
+DJN #188, @-10
+ADD -1, @182
+DJN #188, #-6
+CMP @-21, -87
+SPL #-17, @-150
+SLT #188, @-10
+CMP -1, @182
+SPL #50, @59
+CMP #110, -59
+SPL -60, @-116
+SPL -1, @185
+DJN #-187, @-19
+DJN 26, #-95
+DAT -1, @182
+SPL #-17, -150
+SPL -17, -150
+DJN @189, @-6
+JMN -23, -89
+SPL #-17, -150
+SPL #188, @-10
+ADD -1, @182
+JMZ @50, @59
+MOV @-125, -191
+DAT #-51, @-113
+JMP #85, @-186
+SPL @-32, -164
+SLT #-33, -150
+SPL @64, @-195
+CMP #-17, #-150

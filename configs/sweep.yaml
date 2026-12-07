@@ -1,0 +1,26 @@
+output_dir: results
+core_sizes: [400, 8000]
+mutation_rates: [0.03, 0.10, 0.25]
+environments: [static, changing, coevolution]
+seeds: [0, 1, 2, 3, 4]
+
+pop_size: 120
+generations: 60
+max_len: 50
+init_min_len: 4
+init_max_len: 20
+max_cycles: 16000
+max_processes: 1000
+opponents_per_eval: 5
+survival_weight: 0.25
+crossover_rate: 0.7
+tournament_size: 4
+elitism: 4
+rotation_period: 15
+rotation_subset_size: 2
+diversity_sample_size: 30
+operand_perturb_std: 10.0
+min_battle_gap: 10
+probe_cycles: 500
+bench_eval_top_k: 5
+bench_eval_repeats: 2
